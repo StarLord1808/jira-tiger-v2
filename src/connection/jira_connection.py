@@ -14,7 +14,7 @@ class JiraConnectionManager:
         self._setup_logging()
         self.logger = JiraLogger().logger
         self.session = self._create_session()
-        self.base_url = os.getenv('JIRA_URL')
+        self.base_url = (os.getenv('JIRA_URL') or "").rstrip("/")
         self.auth = HTTPBasicAuth(
             os.getenv('JIRA_USERNAME'),
             os.getenv('JIRA_API_TOKEN')

@@ -5,9 +5,9 @@ with open('requirements.txt') as f:
     requirements = [line.strip() for line in f if line.strip() and not line.startswith('#')]
 
 setup(
-    name="jira-tiger",
-    version="0.1.0",
-    packages=find_packages(),
+    name="jira-progress-reporter",
+    version="0.2.0",
+    packages=find_packages(include=["src", "src.*"]),
     install_requires=requirements
 )
 

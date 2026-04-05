@@ -1,0 +1,19 @@
+teams:
+  - name: Data Platform
+    workstream: Platform
+    jira_labels:
+      - data-platform
+      - dp-infra
+    members:
+      - alice
+      - bob
+
+  - name: Analytics
+    workstream: Insights
+    jira_labels:
+      - analytics
+      - reporting
+    members:
+      - charlie
+      - dana
+

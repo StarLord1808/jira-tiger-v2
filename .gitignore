@@ -174,3 +174,7 @@ cython_debug/
 jira-weekly-data
 teams-markdown
 teams_json
+output/reports/*.json
+output/reports/*.md
+jira_connection.log
+jira_client.log
